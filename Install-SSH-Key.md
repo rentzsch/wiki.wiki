@@ -1,0 +1,1 @@
+`scp ~/.ssh/id_rsa.pub root@example.com:/root/.ssh/authorized_keys`
