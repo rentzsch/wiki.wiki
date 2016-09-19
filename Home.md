@@ -4,4 +4,4 @@ before partial test
 
 [[include:Partial-Test]]
 
-after partial test
+after partial test2
