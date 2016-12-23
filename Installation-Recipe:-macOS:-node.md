@@ -28,3 +28,7 @@ To your `.bash_profile`.
 ### (Re)Install any global node packages
 
 	npm i -g eslint babel-eslint eslint-plugin-react jingo
+    
+You'll need to reinstall global packages again whenever `nvm install stable` ends up installing a newer version of node.
+
+Currently I globally-install only async/await-aware eslint and jingo.
