@@ -31,6 +31,6 @@ To your `.bash_profile`.
     
 ### (Re)Install any global node packages
 
-	yarn global add standard jingo
+	yarn global add standard create-react-app
     
 You'll need to reinstall global packages again whenever `nvm install stable` ends up installing a newer version of node.
