@@ -1,6 +1,6 @@
 ### Install n and Node LTS
 
-    cd ~/code/ext && git clone git@github.com:tj/n.git
+    cd ~/code/ext && git clone https://github.com/tj/n.git
     cd n && make && n lts
 
 ### Install Homebrew
