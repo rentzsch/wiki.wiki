@@ -11,7 +11,7 @@ You'll get a cert warning that the domain's cert is for github. This is fine, pr
     
 ### Install Yarn
 
-    brew update && brew install --ignore-dependencies yarn
+    curl -o- -L https://yarnpkg.com/install.sh | bash
     
 ### (Re)Install any global node packages
 
