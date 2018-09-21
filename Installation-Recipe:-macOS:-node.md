@@ -8,13 +8,13 @@
 Install by running the command on <https://brew.sh>.
 
 You'll get a cert warning that the domain's cert is for github. This is fine, proceed anyway.
-    
+
 ### Install Yarn
 
-    curl -o- -L https://yarnpkg.com/install.sh | bash
-    
+    brew install yarn --without-node
+
 ### (Re)Install any global node packages
 
 	yarn global add standard
-    
+
 You'll need to reinstall global packages again whenever `n lts` ends up installing a newer version of node.
