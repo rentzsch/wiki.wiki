@@ -9,4 +9,8 @@ Install by running the command on <https://brew.sh>.
 
 ### Install Yarn
 
-    brew install yarn
+    % brew install yarn
+
+### Install Account-wide TypeScript (optional)
+
+    % npm install -g typescript
