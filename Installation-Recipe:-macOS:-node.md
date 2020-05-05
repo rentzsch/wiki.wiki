@@ -13,4 +13,4 @@ Install by running the command on <https://brew.sh>.
 
 ### Install Account-wide TypeScript (optional)
 
-    % npm install -g typescript
+    % npm install --global typescript
