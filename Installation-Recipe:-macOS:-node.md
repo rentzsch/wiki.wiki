@@ -5,12 +5,8 @@ Install by running the command on <https://brew.sh>.
 ### Install n and Node LTS
 
     % brew install n
-    % n lts
+    % sudo n lts
 
 ### Install Yarn
 
-    % npm install --global yarn
-
-### Install Account-wide TypeScript (optional)
-
-    % npm install --global typescript
+    % sudo npm install --global yarn
