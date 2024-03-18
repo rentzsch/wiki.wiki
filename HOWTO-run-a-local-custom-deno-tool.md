@@ -3,7 +3,7 @@
 $ mkdir -p ~/.deno/bin
 
 # Add it to your $PATH if it's not already there:
-echo 'export PATH="$HOME/.deno/bin:$PATH"' >> $([ -w ~/.zprofile ] && echo ~/.zprofile || echo ~/.bashrc)
+echo 'export PATH="$HOME/.deno/bin:$PATH"' >> $([ -n "$ZSH_NAME" ] && echo ~/.zprofile || echo ~/.bashrc)
 
 # Create the stub script:
 cd ~/.deno/bin
