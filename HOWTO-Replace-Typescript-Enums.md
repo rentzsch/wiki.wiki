@@ -42,8 +42,8 @@ New way:
 ```ts
 const Role = {
   Admin: "ADMIN",
-  User = "USER",
-  Viewer = "VIEWER"
+  User: "USER",
+  Viewer: "VIEWER",
 } as const;
 type Role = typeof Role[keyof typeof Role];
 ```
